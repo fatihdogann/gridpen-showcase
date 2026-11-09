@@ -13,6 +13,7 @@ in the same workspace.
 | [Live app](https://gridpen.mehmetfatihdogan.com.tr/app) | Account-based workspace access |
 | [Interactive demo](https://gridpen.mehmetfatihdogan.com.tr/demo?node=finance) | Explore a sample finance board in your browser |
 | [Product website](https://gridpen.mehmetfatihdogan.com.tr/) | Features and product overview |
+| [Performance case study](docs/table-edit-case.md) | A single edit in a 100,000-cell table, with browser measurements and a recording |
 
 ![Gridpen: tables, calculation cards, linked charts and a flow diagram](assets/finans.png)
 

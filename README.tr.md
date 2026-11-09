@@ -13,6 +13,7 @@ grafik de aynı çalışma alanında güncellenir.
 | [Canlı uygulama](https://gridpen.mehmetfatihdogan.com.tr/app) | Hesapla çalışma alanına erişim |
 | [Etkileşimli demo](https://gridpen.mehmetfatihdogan.com.tr/demo?node=finance) | Örnek finans panosunu tarayıcıda deneme |
 | [Tanıtım sitesi](https://gridpen.mehmetfatihdogan.com.tr/) | Özellikler ve ürün anlatımı |
+| [Performans vakası](docs/tablo-duzenleme-vakasi.md) | 100.000 hücreli tabloda tek düzenleme, tarayıcı ölçümleri ve ekran kaydı |
 
 ![Gridpen: tablolar, hesap kartları, bağlı grafikler ve akış diyagramı](assets/finans.png)
 
