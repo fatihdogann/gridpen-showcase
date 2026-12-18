@@ -13,27 +13,28 @@ grafik de aynı çalışma alanında güncellenir.
 | [Canlı uygulama](https://gridpen.mehmetfatihdogan.com.tr/app) | Hesapla çalışma alanına erişim |
 | [Etkileşimli demo](https://gridpen.mehmetfatihdogan.com.tr/demo?node=finance) | Örnek finans panosunu tarayıcıda deneme |
 | [Tanıtım sitesi](https://gridpen.mehmetfatihdogan.com.tr/) | Özellikler ve ürün anlatımı |
+| [Kullanım rehberleri](https://gridpen.mehmetfatihdogan.com.tr/#guides) | Ekran görüntülü adım adım rehberler, AI ajanıyla çalışma dahil |
 | [Performans vakası](docs/tablo-duzenleme-vakasi.md) | 100.000 hücreli tabloda tek düzenleme, tarayıcı ölçümleri ve ekran kaydı |
 
-![Gridpen: tablolar, hesap kartları, bağlı grafikler ve akış diyagramı](assets/finans.png)
+![Gridpen: masaüstü ve iPhone'da tablolar, hesap kartları, bağlı grafikler ve akış diyagramı içeren finans panosu](assets/card-tr.webp)
 
 ## Özellikler
 
 - **Sonsuz tuval:** şekiller, kalem, bağlantılar, notlar, çerçeveler ve hizalama araçları.
-- **Tablolar ve hesaplama:** hücre düzenleme, formüller, sıralama/filtreleme ve veri içe/dışa aktarma.
+- **Tablolar ve hesaplama:** hücre düzenleme, `FILTER`, `SORT` ve `UNIQUE` dahil Excel sözdizimli formüller, sıralama/filtreleme ve veri içe/dışa aktarma.
 - **Veriye bağlı grafikler:** tabloları grafiklerle aynı panoda yorumlama.
-- **Zengin metin sayfaları:** görev listeleri, kod blokları, matematik ve dosyalar.
-- **Belge araçları:** PDF görüntüleme ve pano/sayfa dışa aktarımları.
-- **Çalışma alanları:** pano ve sayfa düzeni, arama, çöp kutusu ve yedekleme.
+- **Zengin metin sayfaları:** hazır sayfa düzenleri, tablo ve bilgi kutuları, görev listeleri, kod ve Markdown, matematik ve dosyalar.
+- **Sunumlar:** panodan slaytlar, konuşmacı notu ve sunum modu; PDF veya PowerPoint dosyasından başlatma.
+- **Görevler:** son tarih ve sorumlulu kanban ile kontrol listeleri, takvim görünümü.
+- **İçe/dışa aktarma:** PowerPoint, Excalidraw çizimi ve PDF içe; pano, sayfa ve slayt dışa aktarımı.
+- **Ortak çalışma:** aynı anda birden çok kişiyi davet etme, canlı imleç ve tepkiler.
+- **Çalışma alanları:** pano ve sayfa düzeni, pano içeriğinde arama, çöp kutusu ve yedekleme.
 - **Çevrimdışı çalışma ve eşitleme:** cihazda kayıt, isteğe bağlı bulut eşitlemesi; Türkçe/İngilizce ve açık/koyu tema.
-- **Agent API:** kapsamlandırılmış erişimle çalışma alanı, belge ve tablo işlemleri.
+- **AI ajanı bağlantısı:** MCP destekleyen bir ajan, kapsamlandırılmış izinlerle tablo hazırlar ve panoyu düzenler; uygulamada ajan penceresi ve kullanım rehberleri vardır.
 
-<details>
-<summary>Mobil görünüm</summary>
-
-<img src="assets/mobil.png" alt="Gridpen mobil çalışma alanı" width="360">
-
-</details>
+![Gridpen sunumları: slayt listesi, tablo ve grafik içeren slayt, konuşmacı notu](assets/deck-tr.webp)
+![Gridpen görevleri: son tarihli ve sorumlulu kontrol listesi ile kanban](assets/tasks-tr.webp)
+![Gridpen AI ajanı penceresi: bağlantı durumu ve izin verilen panolar](assets/agent-tr.webp)
 
 ## Teknoloji
 
@@ -56,7 +57,7 @@ flowchart LR
     Doc <-->|İsteğe bağlı eşitleme| API[Hono API]
     API --> DB[(SQLite - hesap ve belge kayıtları)]
     API --> Assets[Dosya / varlık deposu]
-    Agent[Yetkilendirilmiş agent] --> API
+    Agent[Yetkilendirilmiş AI ajanı - MCP] --> API
 ```
 
 Yjs belge modeli yerel çalışma ile sunucu eşitlemesi arasında ortak veri biçimidir.

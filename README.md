@@ -13,27 +13,28 @@ in the same workspace.
 | [Live app](https://gridpen.mehmetfatihdogan.com.tr/app) | Account-based workspace access |
 | [Interactive demo](https://gridpen.mehmetfatihdogan.com.tr/demo?node=finance) | Explore a sample finance board in your browser |
 | [Product website](https://gridpen.mehmetfatihdogan.com.tr/) | Features and product overview |
+| [Usage guides](https://gridpen.mehmetfatihdogan.com.tr/#guides) | Step-by-step guides with screenshots, including working with an AI agent |
 | [Performance case study](docs/table-edit-case.md) | A single edit in a 100,000-cell table, with browser measurements and a recording |
 
-![Gridpen: tables, calculation cards, linked charts and a flow diagram](assets/finans.png)
+![Gridpen: finance board with tables, calculation cards, linked charts and a flow diagram, on desktop and iPhone](assets/card-en.webp)
 
 ## Features
 
 - **Infinite canvas:** shapes, drawing, connectors, notes, frames and alignment tools.
-- **Tables and formulas:** cell editing, calculations, sorting/filtering and data import/export.
+- **Tables and formulas:** cell editing, Excel-syntax formulas including `FILTER`, `SORT` and `UNIQUE`, sorting/filtering and data import/export.
 - **Linked charts:** visualize table data on the same board.
-- **Rich-text pages:** task lists, code blocks, math and files.
-- **Document tools:** PDF viewing and board/page exports.
-- **Workspaces:** organize boards and pages, search, trash and backups.
+- **Rich-text pages:** ready-made page layouts, tables and callouts, task lists, code and Markdown, math and files.
+- **Presentations:** slides built from the board, speaker notes and a presenter mode; start from a PDF or PowerPoint file.
+- **Tasks:** kanban and checklists with due dates, owners and a calendar view.
+- **Import and export:** PowerPoint, Excalidraw drawings and PDF in; board, page and slide exports out.
+- **Collaboration:** invite several people at once, live cursors and reactions.
+- **Workspaces:** organize boards and pages, search board content, trash and backups.
 - **Offline work and sync:** local persistence, optional cloud sync, Turkish/English and light/dark themes.
-- **Agent API:** scoped access to workspace, document and table operations.
+- **AI agent access:** an MCP-capable agent builds tables and edits boards within scoped permissions; an agent window and usage guides are built into the app.
 
-<details>
-<summary>Mobile view</summary>
-
-<img src="assets/mobil.png" alt="Gridpen mobile workspace" width="360">
-
-</details>
+![Gridpen presentations: slide list, a slide with a table and chart, and speaker notes](assets/deck-en.webp)
+![Gridpen tasks: checklist and kanban with due dates and owners](assets/tasks-en.webp)
+![Gridpen AI agent window: connection status and permitted boards](assets/agent-en.webp)
 
 ## Technology
 
@@ -56,7 +57,7 @@ flowchart LR
     Doc <-->|Optional sync| API[Node.js / Hono API]
     API --> DB[(SQLite - accounts and documents)]
     API --> Assets[File / asset storage]
-    Agent[Authorized agent] --> API
+    Agent[Authorized AI agent - MCP] --> API
 ```
 
 The Yjs document model provides a shared data format for local editing and server
