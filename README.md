@@ -4,7 +4,7 @@
 
 **Think, calculate and visualize in one workspace.**
 
-Gridpen combines tables, formulas, charts and notes on an infinite canvas.
+Gridpen combines tables, formulas, charts, notes and slides on an infinite canvas.
 Pages, diagrams and data can connect; editing a table updates its linked chart
 in the same workspace.
 
@@ -17,6 +17,14 @@ in the same workspace.
 | [Performance case study](docs/table-edit-case.md) | A single edit in a 100,000-cell table, with browser measurements and a recording |
 
 ![Gridpen: finance board with tables, calculation cards, linked charts and a flow diagram, on desktop and iPhone](assets/card-en.webp)
+
+## Engineering highlights
+
+- **Own formula engine:** Excel-syntax formulas, including `FILTER`, `SORT` and `UNIQUE`; linked charts recalculate when a cell changes.
+- **Local-first on CRDTs:** boards are stored on the device as Yjs documents and keep working offline; cloud sync is optional per workspace.
+- **Measured at scale:** a single edit in a 100,000-cell table is measured in the browser and documented in a [case study](docs/table-edit-case.md).
+- **Scoped AI access:** agents connect over MCP with their own credentials and board-level permissions, separate from account sessions.
+- **Role-based sharing:** invites default to view-only, and joining requires a verified account.
 
 ## Features
 

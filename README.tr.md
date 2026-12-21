@@ -2,9 +2,9 @@
 
 [English](README.md) · **Türkçe**
 
-**Tabloların ve çalışma düzenin bir arada.**
+**Düşün, hesapla ve görselleştir; tek çalışma alanında.**
 
-Gridpen; tabloları, hesaplamaları, grafik ve notları sonsuz bir tuvalde birleştirir.
+Gridpen; tabloları, hesaplamaları, grafikleri, notları ve sunumları sonsuz bir tuvalde birleştirir.
 Sayfalar, çizimler ve veri birbirine bağlanabilir; bir tablo değişince ona bağlı
 grafik de aynı çalışma alanında güncellenir.
 
@@ -17,6 +17,14 @@ grafik de aynı çalışma alanında güncellenir.
 | [Performans vakası](docs/tablo-duzenleme-vakasi.md) | 100.000 hücreli tabloda tek düzenleme, tarayıcı ölçümleri ve ekran kaydı |
 
 ![Gridpen: masaüstü ve iPhone'da tablolar, hesap kartları, bağlı grafikler ve akış diyagramı içeren finans panosu](assets/card-tr.webp)
+
+## Teknik öne çıkanlar
+
+- **Kendi formül motoru:** `FILTER`, `SORT` ve `UNIQUE` dahil Excel sözdizimli formüller; hücre değişince bağlı grafikler yeniden hesaplanır.
+- **CRDT ile önce cihazda:** panolar cihazda Yjs belgesi olarak tutulur ve internetsiz çalışır; bulut eşitleme çalışma alanı bazında isteğe bağlıdır.
+- **Ölçekte ölçüldü:** 100.000 hücreli tabloda tek düzenleme tarayıcıda ölçüldü ve [vaka notunda](docs/tablo-duzenleme-vakasi.md) belgelendi.
+- **Sınırlı AI erişimi:** ajanlar MCP üzerinden, hesap oturumundan ayrı kimlik bilgileri ve pano bazlı yetkilerle bağlanır.
+- **Rol bazlı paylaşım:** davetler varsayılan olarak yalnız görüntüleme yetkisi verir; katılım doğrulanmış hesap ister.
 
 ## Özellikler
 
